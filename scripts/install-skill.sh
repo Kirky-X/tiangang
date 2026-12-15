@@ -235,7 +235,7 @@ cmd_install() {
         [[ "$ename" == "$p" ]] && { excluded=1; break; }
       done
       [[ $excluded -eq 1 ]] && continue
-      if ! cp -r "$item" "$dest/" 2>/dev/null; then
+      if ! cp -R "$item" "$dest/" 2>/dev/null; then
         cp_failed=1
         break
       fi
